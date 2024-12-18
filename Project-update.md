@@ -3,5 +3,5 @@
 * 🟡 develop the test bench that follows the convention of ROCm.
   * 🟢 use `tests/ci/azureml_tests/test_groups` to find the test bench that runs the nightly build on GPU devices.
   * 🟢 run `tests/ci/azureml_tests/run_groupwise_pytest.py` with arguments like `--testkind` to be `nightly` and `--testgroup` to be `group_gpu_001`.
-  * 🟡 a few unit tests can be the starting points (**NOTE** the elapsed time is captured on the Azure STANDARD_NC6S_V2 VM with 6vCPU, 112 GB memory, and 1 nVIDIA Tesla P100 GPU.
+  * 🟡 a few unit tests can be the starting points. See [here](https://github.com/lezhangamd/recommenders/wiki/Test-bench).
   * 🟡 run the gpu test groups on MI100.
